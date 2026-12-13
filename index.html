@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>セラピナビ|女性のためのオイルマッサージ検索</title>
+<meta name="description" content="女性専用のオイルマッサージ店を全国から探せるポータルサイト。エリアと出張・ルームで探せます。">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{background:var(--plum);color:#fff;padding:44px 0 56px}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.hero p{color:#ecd8e3;max-width:34em}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.map a{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:18px 14px;text-decoration:none;color:#fff;min-height:96px;display:flex;flex-direction:column;justify-content:space-between}
+.map a:hover,.map a:focus-visible{background:var(--accent);outline:none}
+.map a.big{grid-column:span 2;grid-row:span 2;font-size:22px}
+.map b{font-family:"Zen Maru Gothic";font-size:20px}
+.map span{font-size:13px;opacity:.85}
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));counter-reset:s}
+.steps div{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.steps div::before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+.cta{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div id="gate" hidden role="dialog" aria-modal="true" aria-labelledby="gate-t"><div><h2 id="gate-t">年齢の確認</h2><p>このサイトは18歳以上の女性向けの情報サイトです。あなたは18歳以上ですか。</p><div class="row"><button class="btn" id="gate-yes">18歳以上です</button><button class="btn ghost" id="gate-no">18歳未満です</button></div></div></div>
+<div id="site-header"></div>
+<main>
+<section class="hero"><div class="wrap">
+ <div><h1>女性向けオイルマッサージを全国から探す</h1><p>女性専用のオイルマッサージを、エリアと「出張・ルーム」から探せます。掲載店はすべて運営が書類を確認したお店です。</p><p><a class="btn" href="osaka.html">お店を探す</a></p></div>
+ <nav class="map" aria-label="エリアから探す">
+  <a class="big" href="osaka.html#osaka"><b>大阪</b><span>梅田・心斎橋・難波・天王寺</span></a>
+  <a href="osaka.html#kyoto"><b>京都</b><span>掲載店を募集中</span></a>
+  <a href="osaka.html#hyogo"><b>兵庫</b><span>掲載店を募集中</span></a>
+  <a href="osaka.html#tokyo"><b>東京</b><span>掲載店を募集中</span></a>
+  <a href="osaka.html#tokushima"><b>徳島</b><span>徳島市・県内</span></a>
+  <a href="osaka.html#all"><b>全国すべて</b><span>全エリア</span></a>
+ </nav>
+</div></section>
+<section><div class="wrap"><h2>ピックアップのお店</h2><p class="muted">プレミアム掲載のお店です。「PR」は広告枠です。</p><div class="grid" id="pick"></div></div></section>
+<section class="band" id="guide"><div class="wrap"><h2>はじめての方へ</h2><div class="steps">
+ <div><h3>エリアと形で選ぶ</h3><p>ホテルやご自宅に来てもらう「出張」か、お店の個室に行く「ルーム」かを選べます。</p></div>
+ <div><h3>料金と時間を見る</h3><p>コースの時間と料金、交通費やルーム代が込みかどうかを、店舗ページで確かめてください。</p></div>
+ <div><h3>お店に直接予約</h3><p>予約はLINEや電話でお店に直接。不安なことは予約のときに伝えておくと安心です。</p></div>
+</div></div></section>
+<section><div class="wrap cta"><div><h2>掲載をご希望の店舗様へ</h2><p class="muted">開始記念として、最初の20店は3か月無料で掲載できます。</p></div><a class="btn" href="keisai.html">掲載のご案内を見る</a></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="shared.js"></script>
+<script>{document.getElementById('pick').innerHTML=PORTAL.list('all').filter(s=>s.plan==='premium').map(PORTAL.card).join('')}</script>
+</body></html>

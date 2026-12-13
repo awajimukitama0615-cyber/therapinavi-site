@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お店を探す|セラピナビ</title>
+<meta name="description" content="女性専用のオイルマッサージ店を全国から探せるポータルサイト。エリアと出張・ルームで探せます。">
+<link rel="stylesheet" href="style.css">
+<style>
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 26px}
+.filters label{font-size:14px;color:var(--sub);display:flex;flex-direction:column;gap:4px}
+select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.top{background:var(--blush);padding:36px 0 20px}
+</style></head><body>
+<div id="site-header"></div>
+<main>
+<div class="top"><div class="wrap"><h1 id="ttl">全国のお店</h1><p class="muted">有料掲載のお店はプランの順(プレミアム→スタンダード→ライト)に表示しています。「PR」は広告枠です。無料掲載のお店は下に文字だけで並べています。</p>
+<div class="filters">
+ <label>エリア<select id="pref"><option value="all">全国すべて</option><option value="osaka">大阪</option><option value="kyoto">京都</option><option value="hyogo">兵庫</option><option value="tokushima">徳島</option><option value="tokyo">東京</option><option value="aichi">名古屋</option></select></label>
+ <label>形<select id="type"><option value="all">すべて</option><option value="出張">出張</option><option value="ルーム">ルーム</option></select></label>
+ <label>お店の種類<select id="kind"><option value="all">すべて</option><option value="todoke">届出済みのお店</option><option value="seiyaku">性的サービスなしのお店</option></select></label>
+</div></div></div>
+<section><div class="wrap"><p class="muted" id="count"></p><div class="grid" id="list"></div><div id="freebox" style="margin-top:32px"><h2 style="font-size:20px">そのほかの掲載店</h2><ul class="textlist" id="free"></ul></div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="shared.js"></script>
+<script>{
+const K=document.getElementById('kind'),F=document.getElementById('free'),FB=document.getElementById('freebox'),P=document.getElementById('pref'),T=document.getElementById('type'),L=document.getElementById('list'),C=document.getElementById('count'),H=document.getElementById('ttl');
+const names={all:'全国',osaka:'大阪',kyoto:'京都',hyogo:'兵庫',tokushima:'徳島',tokyo:'東京',aichi:'名古屋'};
+const draw=()=>{const r=PORTAL.list(P.value,T.value,K.value),f=PORTAL.free(P.value,T.value,K.value);L.innerHTML=r.map(PORTAL.card).join('')||(f.length?'':'<p>このエリアは掲載店を募集中です。</p>');F.innerHTML=f.map(PORTAL.textRow).join('');FB.hidden=!f.length;C.textContent=(r.length+f.length)+'店';H.textContent=names[P.value]+'のお店'};
+const fromHash=()=>{const h=location.hash.slice(1);if(names[h])P.value=h;draw()};
+P.addEventListener('change',()=>{location.hash=P.value});T.addEventListener('change',draw);K.addEventListener('change',draw);
+addEventListener('hashchange',fromHash);fromHash();
+}</script>
+</body></html>

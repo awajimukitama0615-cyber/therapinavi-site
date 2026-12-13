@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>掲載のご案内|セラピナビ</title>
+<meta name="description" content="女性専用のオイルマッサージ店を全国から探せるポータルサイト。エリアと出張・ルームで探せます。">
+<link rel="stylesheet" href="style.css">
+<style>
+.top{background:var(--plum);color:#fff;padding:44px 0}
+.top p{color:#ecd8e3;max-width:40em}
+.plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.plan.hl{border:2px solid var(--accent)}
+.plan .yen{font:700 32px "Zen Maru Gothic";color:var(--accent)}
+.plan ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:14px}
+.flow{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.flow div{background:var(--card);border-radius:14px;padding:16px;border-left:4px solid var(--accent)}
+form{display:grid;gap:14px;max-width:640px}
+form label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.chk{flex-direction:row!important;align-items:flex-start;font-weight:400!important}
+.chk input{min-height:auto;margin-top:6px}
+#done{background:var(--blush);padding:14px;border-radius:12px}
+</style></head><body>
+<div id="site-header"></div>
+<main>
+<div class="top"><div class="wrap"><h1>掲載のご案内</h1><p>女性専用のオイルマッサージ店を探している全国の方に、あなたのお店を届けます。開始記念として、最初の20店は3か月無料です。</p></div></div>
+<section><div class="wrap"><h2>プランと料金</h2><p class="muted">月額・税込。1か月ごとの契約で、翌月分を前払いでお振込みいただきます。</p>
+<div class="plans">
+ <div class="plan"><h3>無料掲載</h3><div class="yen">0円</div><ul><li>文字だけの掲載(写真・紹介文なし)</li><li>店名・エリア・形・営業時間</li><li>公式サイトへのリンク</li><li>一覧のいちばん下に表示</li><li>お店のサイトに当サイトのバナーを貼ることが条件</li></ul></div>
+ <div class="plan"><span class="rank">有料 ランク3</span><h3>ライト</h3><div class="yen">3,300円</div><ul><li>写真1枚と紹介文</li><li>料金の目安と営業時間</li><li>無料掲載より上に表示</li></ul></div>
+ <div class="plan"><span class="rank">有料 ランク2</span><h3>スタンダード</h3><div class="yen">5,500円</div><ul><li>写真5枚と店舗ページ</li><li>コースと料金の表</li><li>セラピスト紹介</li><li>LINE・電話の予約ボタン</li><li>ライトより上に表示</li></ul></div>
+ <div class="plan hl"><span class="rank">有料 ランク1</span><h3>プレミアム</h3><div class="yen">11,000円</div><ul><li>スタンダードの内容すべて</li><li>写真の枚数に上限なし</li><li>紹介動画を載せられる</li><li>一覧のいちばん上に大きく表示(PR)</li><li>トップの「ピックアップ」に掲載(PR)</li></ul></div>
+</div>
+<p class="muted" style="margin-top:14px">オプション:トップページの大きな広告枠(月22,000円・4枠まで)。プレミアムのお店だけお申し込みいただけます。</p></div></div></section>
+<section class="band"><div class="wrap"><h2>掲載の条件</h2>
+<p>安心して使ってもらえるサイトにするため、次のどちらかをお出しいただいたお店だけを掲載しています。どちらの書類をいただいたかは、一覧と店舗ページに「届出済み」「性的サービスなし」の印で表示します。</p>
+<ul><li>無店舗型性風俗特殊営業の届出確認書の写し</li><li>性的なサービスを行わない旨の誓約書(当サイトの書式)</li></ul>
+<p>あわせて、18歳未満の方を客にしないこと、体への効果を約束する表現を使わないことをお願いしています。条件に反するとわかった場合は掲載を止めます。</p></div></section>
+<section><div class="wrap"><h2>掲載までの流れ</h2><div class="flow">
+ <div><b>1. お申し込み</b><br>下のフォームから</div><div><b>2. 書類の確認</b><br>届出確認書か誓約書</div><div><b>3. 情報の入力</b><br>写真と料金をいただき、こちらでページを作成</div><div><b>4. 掲載開始</b><br>内容をご確認のうえ公開</div>
+</div></div></section>
+<section class="band"><div class="wrap"><h2>お申し込み</h2>
+<form id="f">
+ <label>店名<input name="shop" required></label>
+ <label>エリア<select name="area"><option>大阪</option><option>京都</option><option>兵庫</option><option>その他の関西</option><option>徳島・四国</option><option>東京・関東</option><option>名古屋・東海</option><option>その他の地域</option></select></label>
+ <label>ご希望のプラン<select name="plan"><option>無料掲載(文字のみ)</option><option>ライト</option><option>スタンダード</option><option>プレミアム</option><option>プレミアム+トップバナー</option></select></label>
+ <label>ご担当者のメールアドレス<input type="email" name="mail" required></label>
+ <label>公式サイトのアドレス<input type="url" name="url" placeholder="https://"></label>
+ <label class="chk"><input type="checkbox" required> 掲載の条件を読み、届出確認書か誓約書を出すことに同意します</label>
+ <button class="btn" type="submit">申し込む</button>
+ <p id="done" hidden>メールアプリが開きます。内容を確かめて、そのまま送信してください。開かない場合は下のアドレスへ直接お送りください。</p>
+</form>
+<p class="muted" style="margin-top:18px">メールでのお申し込み・ご質問は <a href="mailto:therapinavi.jp@outlook.jp">therapinavi.jp@outlook.jp</a> まで。掲載店の紹介はInstagram <a href="https://www.instagram.com/therapinavi/" rel="noopener">@therapinavi</a> でも行っています。</p></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="shared.js"></script>
+<script>{const f=document.getElementById('f');f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const body=`店名:${d.get('shop')}\nエリア:${d.get('area')}\nご希望のプラン:${d.get('plan')}\nご担当者のメール:${d.get('mail')}\n公式サイト:${d.get('url')||''}\n\n掲載の条件を読み、届出確認書か誓約書を出すことに同意します。`;location.href='mailto:therapinavi.jp@outlook.jp?subject='+encodeURIComponent('掲載申し込み:'+d.get('shop'))+'&body='+encodeURIComponent(body);document.getElementById('done').hidden=false})}</script>
+</body></html>
