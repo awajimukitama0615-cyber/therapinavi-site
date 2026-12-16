@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>セラピナビ|女性のためのオイルマッサージ検索</title>
-<meta name="description" content="女性専用のオイルマッサージ店を全国から探せるポータルサイト。エリアと出張・ルームで探せます。">
+<title>セラピナビ|女性専用のオイルマッサージ・出張マッサージを全国から探す</title>
+<meta name="description" content="女性専用のオイルマッサージ店を探せるポータルサイト。大阪・徳島などのエリアと、ホテルや自宅に来てもらう「出張」、お店の個室に行く「ルーム」から選べます。">
+<link rel="canonical" href="https://therapinavi-site.therapinavi-jp.workers.dev/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="セラピナビ"><meta property="og:title" content="セラピナビ|女性専用のオイルマッサージ・出張マッサージを全国から探す"><meta property="og:description" content="女性専用のオイルマッサージ店を探せるポータルサイト。大阪・徳島などのエリアと、ホテルや自宅に来てもらう「出張」、お店の個室に行く「ルーム」から選べます。"><meta property="og:url" content="https://therapinavi-site.therapinavi-jp.workers.dev/"><meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="style.css">
 <style>
 .hero{background:var(--plum);color:#fff;padding:44px 0 56px}
@@ -17,19 +19,25 @@
 .steps div{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
 .steps div::before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
 .cta{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.links{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.links a b{display:block;margin-bottom:4px}
+.links a span{font-size:14px;color:var(--sub)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-</style></head><body>
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"セラピナビ","url":"https://therapinavi-site.therapinavi-jp.workers.dev/","description":"女性専用のオイルマッサージ店を探せるポータルサイト"}</script>
+</head><body>
 <div id="gate" hidden role="dialog" aria-modal="true" aria-labelledby="gate-t"><div><h2 id="gate-t">年齢の確認</h2><p>このサイトは18歳以上の女性向けの情報サイトです。あなたは18歳以上ですか。</p><div class="row"><button class="btn" id="gate-yes">18歳以上です</button><button class="btn ghost" id="gate-no">18歳未満です</button></div></div></div>
 <div id="site-header"></div>
 <main>
 <section class="hero"><div class="wrap">
  <div><h1>女性向けオイルマッサージを全国から探す</h1><p>女性専用のオイルマッサージを、エリアと「出張・ルーム」から探せます。掲載店はすべて運営が書類を確認したお店です。</p><p><a class="btn" href="osaka.html">お店を探す</a></p></div>
  <nav class="map" aria-label="エリアから探す">
-  <a class="big" href="osaka.html#osaka"><b>大阪</b><span>梅田・心斎橋・難波・天王寺</span></a>
+  <a class="big" href="area-osaka.html"><b>大阪</b><span>梅田・心斎橋・難波・天王寺</span></a>
   <a href="osaka.html#kyoto"><b>京都</b><span>掲載店を募集中</span></a>
   <a href="osaka.html#hyogo"><b>兵庫</b><span>掲載店を募集中</span></a>
   <a href="osaka.html#tokyo"><b>東京</b><span>掲載店を募集中</span></a>
-  <a href="osaka.html#tokushima"><b>徳島</b><span>徳島市・県内</span></a>
+  <a href="area-tokushima.html"><b>徳島</b><span>徳島市・県内</span></a>
   <a href="osaka.html#all"><b>全国すべて</b><span>全エリア</span></a>
  </nav>
 </div></section>
@@ -38,6 +46,10 @@
  <div><h3>エリアと形で選ぶ</h3><p>ホテルやご自宅に来てもらう「出張」か、お店の個室に行く「ルーム」かを選べます。</p></div>
  <div><h3>料金と時間を見る</h3><p>コースの時間と料金、交通費やルーム代が込みかどうかを、店舗ページで確かめてください。</p></div>
  <div><h3>お店に直接予約</h3><p>予約はLINEや電話でお店に直接。不安なことは予約のときに伝えておくと安心です。</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>はじめての方への読みもの</h2><div class="links">
+ <a href="guide-first.html"><b>はじめての女性向けオイルマッサージ</b><span>出張とルームの違い、料金の見方、予約のときに伝えておくこと</span></a>
+ <a href="guide-hotel.html"><b>ホテルで出張マッサージを頼むとき</b><span>予約の前に確かめたいことと、当日の準備</span></a>
 </div></div></section>
 <section><div class="wrap cta"><div><h2>掲載をご希望の店舗様へ</h2><p class="muted">開始記念として、最初の20店は3か月無料で掲載できます。</p></div><a class="btn" href="keisai.html">掲載のご案内を見る</a></div></section>
 </main>
