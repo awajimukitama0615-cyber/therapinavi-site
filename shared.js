@@ -1,8 +1,8 @@
 {
 const SHOPS=[
  {id:'harmonia',name:'Harmonia(ハルモニア)',area:'大阪市内',pref:'osaka',type:['ルーム'],price:'80分 18,000円〜(ルーム代込み)',hours:'12:00〜24:00(最終受付21:30)',text:'ハーブティーで一息ついてから始まる、完全個室のオイルトリートメント。長めのコースほどお得です。',plan:'premium',kind:'seiyaku',sample:false,page:'shop-harmonia.html',img:'img/harmonia-room.jpg',thumbs:['img/harmonia-tea.jpg']},
- {id:'athena',name:'アテナ',area:'大阪市内',pref:'osaka',type:['出張','ルーム'],price:'料金は店舗ページで',hours:'完全予約制',text:'女性専用のアロマオイルマッサージ。施術前に希望や苦手な箇所を確認し、お好みに合わせます。',plan:'premium',kind:'seiyaku',sample:false,page:'shop-athena.html'},
- {id:'aphrodite',name:'アフロディーテ',area:'徳島',pref:'tokushima',type:['出張'],price:'料金は店舗ページで',hours:'完全予約制',text:'徳島のホテルやご自宅に伺う、女性専用の出張オイルマッサージ。施術の前に希望や苦手な箇所を確認し、お好みに合わせて全身をほぐします。',plan:'premium',kind:'seiyaku',sample:false,page:'shop-aphrodite.html'}
+ {id:'athena',name:'アテナ',area:'大阪市内',pref:'osaka',type:['出張','ルーム'],price:'料金は店舗ページで',hours:'完全予約制',text:'女性専用のアロマオイルマッサージ。施術前に希望や苦手な箇所を確認し、お好みに合わせます。',plan:'premium',kind:'seiyaku',sample:false,page:'shop-athena.html',img:'img/athena-treatment.jpg',thumbs:['img/athena-back.jpg']},
+ {id:'aphrodite',name:'アフロディーテ',area:'徳島',pref:'tokushima',type:['出張'],price:'料金は店舗ページで',hours:'完全予約制',text:'徳島のホテルやご自宅に伺う、女性専用の出張オイルマッサージ。施術の前に希望や苦手な箇所を確認し、お好みに合わせて全身をほぐします。',plan:'premium',kind:'seiyaku',sample:false,page:'shop-aphrodite.html',img:'img/aphrodite-hotel.jpg',thumbs:['img/aphrodite-home.jpg']}
 ];
 const RANK={premium:0,standard:1,light:2,free:3};
 const PLAN_NAME={premium:'プレミアム',standard:'スタンダード',light:'ライト',free:'無料掲載'};
